@@ -1,4 +1,4 @@
-cat > ~/DevOps/Assignments/Assignment01/README.md << 'EOF'
+
 # Assignment 01: Build a Multi-Container Web Application with Docker Compose
 
 - **Student Name:** Areeba Hameed
